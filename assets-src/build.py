@@ -4,7 +4,7 @@ O _ferramentas/publicar.py troca SITE sozinho pelo domínio real da Vercel."""
 import pathlib
 HERE = pathlib.Path(__file__).resolve().parent; SITE_DIR = HERE.parent
 SITE = "https://arthurmurilomassage.vercel.app/"
-OG_VER = 1
+OG_VER = 2
 PREVIEW = True   # noindex enquanto for prévia
 
 # Logo redesenhado em vetor a partir do logo real (Goldie/Instagram): selo vermelho com a figura

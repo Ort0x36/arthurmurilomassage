@@ -17,7 +17,7 @@ HTML = f"""<!DOCTYPE html><html><head><meta charset="utf-8">
 h1{{font-family:Literata,serif;font-size:58px;line-height:1.08;margin-top:56px;font-weight:700}}
 h1 em{{font-style:italic;font-weight:500;color:#F2C9C2}}
 .selos{{display:flex;gap:14px;margin-top:34px}}
-.selos span{{background:rgba(246,240,232,.08);border:1px solid #3A332E;border-radius:999px;padding:10px 18px;font-size:21px;font-weight:500}}
+.selos span{{background:rgba(246,240,232,.08);border:1px solid #3A332E;border-radius:999px;padding:10px 18px;font-size:21px;font-weight:500;white-space:nowrap}}
 .selos b{{color:#F0B44C}}
 .foto{{position:absolute;right:56px;top:55px;width:520px;height:520px;border-radius:50%;overflow:hidden;border:8px solid #0F0D0C;box-shadow:0 0 0 2px #BC2318}}
 .foto img{{width:100%;height:100%;object-fit:cover;object-position:50% 22%}}
@@ -25,7 +25,7 @@ h1 em{{font-style:italic;font-weight:500;color:#F2C9C2}}
 </style></head><body>
 <div class="txt"><div class="marca"><div class="s">{SELO}</div><div><div class="n">{NOME}</div><small>MASSAGE THERAPY</small></div></div>
 <h1>Massage on Sackville Place, <em>Dublin 1</em></h1>
-<div class="selos"><span><b>&#9733;</b> 4.9 on Google</span><span>133 reviews on Goldie</span></div></div>
+<div class="selos"><span><b>&#9733;</b> 4.9 · 252 Google reviews</span><span>133 Goldie reviews</span></div></div>
 <div class="foto"><img src="{IMG}/arthur-hands.jpg"></div><div class="faixa"></div>
 </body></html>"""
 tmp = HERE / "og-image.html"; tmp.write_text(HTML, encoding="utf-8")
